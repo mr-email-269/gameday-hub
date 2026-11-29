@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T23:46:02-05:00",
+ "generated_at": "2026-11-28T23:47:34-05:00",
  "advisor": {
-  "state": "working",
-  "last_active": "2026-11-28T23:45:58",
-  "now": "Reading your text"
+  "state": "idle",
+  "last_active": "2026-11-28T23:46:06",
+  "now": "Waiting for your next text"
  },
  "delegations": [
   {
