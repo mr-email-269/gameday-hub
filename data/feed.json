@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T10:15:23-05:00",
+ "generated_at": "2026-12-04T10:16:56-05:00",
  "advisor": {
-  "state": "working",
-  "last_active": "2026-12-04T10:15:04",
-  "now": "Researching Replace injured TEs: Loveland and Higbee"
+  "state": "idle",
+  "last_active": "2026-12-04T10:16:09",
+  "now": "Waiting for your next text"
  },
  "delegations": [
   {
@@ -128,9 +128,9 @@
   {
    "label": "Research: Replace injured TEs: Loveland and Higbee",
    "kind": "research",
-   "status": "running",
+   "status": "done",
    "started": "2026-12-04T10:15:04",
-   "done": null
+   "done": "2026-12-04T10:16:09"
   }
  ],
  "research": {
@@ -209,8 +209,8 @@
     "slug": "replace-injured-tes-loveland-and-higbee",
     "title": "Replace injured TEs: Loveland and Higbee",
     "why": "Colston Loveland is Out in your 🐝🐀 league and Tyler Higbee is Out in Carbon Arc, so you need a TE for each lineup this week.",
-    "status": "running",
-    "updated": "2026-12-04T10:15:04"
+    "status": "done",
+    "updated": "2026-12-04T10:16:09"
    },
    {
     "slug": "bye-weeks-and-def-streamers-for-playoffs",
@@ -218,9 +218,22 @@
     "why": "Your Patriots and Giants DEF in the 🐝🐀 league are shaky, so lining up matchup-based streamers now keeps your 6-6 team from bleeding points before the playoff push.",
     "status": "planned",
     "updated": "2026-12-01T10:15:55"
+   },
+   {
+    "slug": "week-13-nfl-parlay-picks-for-the-group-chat",
+    "title": "Week 13 NFL parlay picks for the group chat",
+    "why": "You said you're in on the friends' parlay chat, so this gives you a few well-reasoned legs, ideally ones that don't clash with your own fantasy starters like Goff, Chase and Waddle.",
+    "status": "planned",
+    "updated": "2026-12-04T10:16:16"
    }
   ],
   "reports": [
+   {
+    "slug": "replace-injured-tes-loveland-and-higbee",
+    "title": "Replace injured TEs: Loveland and Higbee",
+    "date": "2026-12-04",
+    "summary": "You don't need a new TE in either league this week. Higbee already played Thursday and Barner is starting for Loveland in 🐝🐀, but in EPIC you should start Barne"
+   },
    {
     "slug": "kyren-williams-vs-blake-corum-who-to-start",
     "title": "Kyren Williams vs Blake Corum: who to start",
