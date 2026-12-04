@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T23:40:14-05:00",
+ "generated_at": "2026-12-04T10:15:23-05:00",
  "advisor": {
-  "state": "idle",
-  "last_active": "2026-12-01T10:15:51",
-  "now": "Waiting for your next text"
+  "state": "working",
+  "last_active": "2026-12-04T10:15:04",
+  "now": "Researching Replace injured TEs: Loveland and Higbee"
  },
  "delegations": [
   {
@@ -124,6 +124,13 @@
    "status": "done",
    "started": "2026-12-01T10:15:55",
    "done": "2026-12-01T10:16:45"
+  },
+  {
+   "label": "Research: Replace injured TEs: Loveland and Higbee",
+   "kind": "research",
+   "status": "running",
+   "started": "2026-12-04T10:15:04",
+   "done": null
   }
  ],
  "research": {
@@ -202,8 +209,8 @@
     "slug": "replace-injured-tes-loveland-and-higbee",
     "title": "Replace injured TEs: Loveland and Higbee",
     "why": "Colston Loveland is Out in your 🐝🐀 league and Tyler Higbee is Out in Carbon Arc, so you need a TE for each lineup this week.",
-    "status": "planned",
-    "updated": "2026-11-27T10:16:31"
+    "status": "running",
+    "updated": "2026-12-04T10:15:04"
    },
    {
     "slug": "bye-weeks-and-def-streamers-for-playoffs",
