@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T00:23:41-05:00",
+ "generated_at": "2026-12-03T23:40:14-05:00",
  "advisor": {
   "state": "idle",
-  "last_active": "2026-11-29T00:22:57",
+  "last_active": "2026-12-01T10:15:51",
   "now": "Waiting for your next text"
  },
  "delegations": [
@@ -110,6 +110,20 @@
    "status": "done",
    "started": "2026-11-27T10:15:06",
    "done": "2026-11-27T10:16:25"
+  },
+  {
+   "label": "Research: Kyren Williams vs Blake Corum: who to start",
+   "kind": "research",
+   "status": "done",
+   "started": "2026-12-01T10:15:05",
+   "done": "2026-12-01T10:15:51"
+  },
+  {
+   "label": "Weekly self-review",
+   "kind": "check",
+   "status": "done",
+   "started": "2026-12-01T10:15:55",
+   "done": "2026-12-01T10:16:45"
   }
  ],
  "research": {
@@ -181,8 +195,8 @@
     "slug": "kyren-williams-vs-blake-corum-who-to-start",
     "title": "Kyren Williams vs Blake Corum: who to start",
     "why": "In 🐝🐀 you have both Rams backs on your bench with Kyren questionable and Woody Marks out, so sorting out the split could fix your RB2 spot.",
-    "status": "planned",
-    "updated": "2026-11-24T10:15:48"
+    "status": "done",
+    "updated": "2026-12-01T10:15:51"
    },
    {
     "slug": "replace-injured-tes-loveland-and-higbee",
@@ -190,9 +204,22 @@
     "why": "Colston Loveland is Out in your 🐝🐀 league and Tyler Higbee is Out in Carbon Arc, so you need a TE for each lineup this week.",
     "status": "planned",
     "updated": "2026-11-27T10:16:31"
+   },
+   {
+    "slug": "bye-weeks-and-def-streamers-for-playoffs",
+    "title": "Bye weeks and DEF streamers for playoffs",
+    "why": "Your Patriots and Giants DEF in the 🐝🐀 league are shaky, so lining up matchup-based streamers now keeps your 6-6 team from bleeding points before the playoff push.",
+    "status": "planned",
+    "updated": "2026-12-01T10:15:55"
    }
   ],
   "reports": [
+   {
+    "slug": "kyren-williams-vs-blake-corum-who-to-start",
+    "title": "Kyren Williams vs Blake Corum: who to start",
+    "date": "2026-12-01",
+    "summary": "Start Blake Corum as your RB2 in 🐝🐀. He's taken over the Rams' backfield. Kyren Williams is a flex-only play this week, and only if he's active for Thursday nig"
+   },
    {
     "slug": "fill-your-empty-rb-and-flex-slots",
     "title": "Fill your empty RB and FLEX slots",
