@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:16:08-05:00",
+ "generated_at": "2026-12-08T10:17:41-05:00",
  "advisor": {
   "state": "idle",
   "last_active": "2026-12-08T10:16:00",
@@ -138,6 +138,13 @@
    "status": "done",
    "started": "2026-12-08T10:15:03",
    "done": "2026-12-08T10:16:00"
+  },
+  {
+   "label": "Weekly self-review",
+   "kind": "check",
+   "status": "done",
+   "started": "2026-12-08T10:16:09",
+   "done": "2026-12-08T10:17:08"
   }
  ],
  "research": {
@@ -232,6 +239,13 @@
     "why": "You said you're in on the friends' parlay chat, so this gives you a few well-reasoned legs, ideally ones that don't clash with your own fantasy starters like Goff, Chase and Waddle.",
     "status": "planned",
     "updated": "2026-12-04T10:16:16"
+   },
+   {
+    "slug": "playoff-cutoff-math-for-your-6-7-team",
+    "title": "Playoff cutoff math for your 6-7 team",
+    "why": "At 6-7 in the 16-team 🐝🐀 league you need to know the win total and PF tiebreaker you're chasing, and what your last games must look like.",
+    "status": "planned",
+    "updated": "2026-12-08T10:16:09"
    }
   ],
   "reports": [
