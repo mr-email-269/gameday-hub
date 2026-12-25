@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T16:32:40-05:00",
+ "generated_at": "2026-12-25T10:15:48-05:00",
  "advisor": {
-  "state": "idle",
-  "last_active": "2026-12-22T10:16:41",
-  "now": "Waiting for your next text"
+  "state": "working",
+  "last_active": "2026-12-25T10:15:05",
+  "now": "Researching Week 16 NFL parlay picks for group chat"
  },
  "delegations": [
   {
@@ -187,6 +187,13 @@
    "status": "done",
    "started": "2026-12-22T10:16:47",
    "done": "2026-12-22T10:17:27"
+  },
+  {
+   "label": "Research: Week 16 NFL parlay picks for group chat",
+   "kind": "research",
+   "status": "running",
+   "started": "2026-12-25T10:15:05",
+   "done": null
   }
  ],
  "research": {
@@ -307,8 +314,8 @@
     "slug": "week-16-nfl-parlay-picks-for-group-chat",
     "title": "Week 16 NFL parlay picks for group chat",
     "why": "You're in the group chat for parlays and the week 13-15 picks are done, so week 16 is next.",
-    "status": "planned",
-    "updated": "2026-12-18T10:16:02"
+    "status": "running",
+    "updated": "2026-12-25T10:15:05"
    },
    {
     "slug": "richardson-vs-goff-week-16-epic-starter",
