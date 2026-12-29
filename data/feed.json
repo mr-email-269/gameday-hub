@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T10:15:03-05:00",
+ "generated_at": "2026-12-29T10:16:36-05:00",
  "advisor": {
-  "state": "working",
-  "last_active": "2026-12-29T10:15:02",
-  "now": "Researching Richardson vs. Goff: Week 16 EPIC starter"
+  "state": "idle",
+  "last_active": "2026-12-29T10:16:00",
+  "now": "Waiting for your next text"
  },
  "delegations": [
   {
@@ -198,8 +198,15 @@
   {
    "label": "Research: Richardson vs. Goff: Week 16 EPIC starter",
    "kind": "research",
-   "status": "running",
+   "status": "done",
    "started": "2026-12-29T10:15:02",
+   "done": "2026-12-29T10:16:00"
+  },
+  {
+   "label": "Weekly self-review",
+   "kind": "check",
+   "status": "running",
+   "started": "2026-12-29T10:16:06",
    "done": null
   }
  ],
@@ -328,8 +335,8 @@
     "slug": "richardson-vs-goff-week-16-epic-starter",
     "title": "Richardson vs. Goff: Week 16 EPIC starter",
     "why": "Your 9-5 EPIC team has Anthony Richardson starting with Jared Goff on the bench, so this call could swing your playoff matchup.",
-    "status": "running",
-    "updated": "2026-12-29T10:15:02"
+    "status": "done",
+    "updated": "2026-12-29T10:16:00"
    },
    {
     "slug": "game-status-check-london-stevenson-tuten-evans",
@@ -337,9 +344,22 @@
     "why": "Your Week 16 lineups include questionable players in EPIC (London, Stevenson), Meech Invitational (Tuten) and Carbon Arc (Evans), so you need backups ready before they lock.",
     "status": "planned",
     "updated": "2026-12-25T10:16:48"
+   },
+   {
+    "slug": "carbon-arc-week-17-start-sit-and-streamers",
+    "title": "Carbon Arc week 17 start/sit and streamers",
+    "why": "Your 89.2-75.34 week 16 playoff win could put your team in the title game, so check Parkinson's status, your RB/FLEX choices and the best available DEF and kicker.",
+    "status": "planned",
+    "updated": "2026-12-29T10:16:06"
    }
   ],
   "reports": [
+   {
+    "slug": "richardson-vs-goff-week-16-epic-starter",
+    "title": "Richardson vs. Goff: Week 16 EPIC starter",
+    "date": "2026-12-29",
+    "summary": "Week 16 is over, and Goff was in your EPIC lineup, not Richardson. You trailed 104.72-84.36, and Richardson wouldn't have closed that gap; if you play in Week 1"
+   },
    {
     "slug": "week-16-nfl-parlay-picks-for-group-chat",
     "title": "Week 16 NFL parlay picks for group chat",
