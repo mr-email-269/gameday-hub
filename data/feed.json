@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T10:17:21-05:00",
+ "generated_at": "2026-12-29T10:15:03-05:00",
  "advisor": {
-  "state": "idle",
-  "last_active": "2026-12-25T10:16:42",
-  "now": "Waiting for your next text"
+  "state": "working",
+  "last_active": "2026-12-29T10:15:02",
+  "now": "Researching Richardson vs. Goff: Week 16 EPIC starter"
  },
  "delegations": [
   {
@@ -194,6 +194,13 @@
    "status": "done",
    "started": "2026-12-25T10:15:05",
    "done": "2026-12-25T10:16:42"
+  },
+  {
+   "label": "Research: Richardson vs. Goff: Week 16 EPIC starter",
+   "kind": "research",
+   "status": "running",
+   "started": "2026-12-29T10:15:02",
+   "done": null
   }
  ],
  "research": {
@@ -321,8 +328,8 @@
     "slug": "richardson-vs-goff-week-16-epic-starter",
     "title": "Richardson vs. Goff: Week 16 EPIC starter",
     "why": "Your 9-5 EPIC team has Anthony Richardson starting with Jared Goff on the bench, so this call could swing your playoff matchup.",
-    "status": "planned",
-    "updated": "2026-12-22T10:16:47"
+    "status": "running",
+    "updated": "2026-12-29T10:15:02"
    },
    {
     "slug": "game-status-check-london-stevenson-tuten-evans",
