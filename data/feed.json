@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:16:36-05:00",
+ "generated_at": "2026-12-29T10:18:08-05:00",
  "advisor": {
   "state": "idle",
   "last_active": "2026-12-29T10:16:00",
@@ -205,9 +205,9 @@
   {
    "label": "Weekly self-review",
    "kind": "check",
-   "status": "running",
+   "status": "done",
    "started": "2026-12-29T10:16:06",
-   "done": null
+   "done": "2026-12-29T10:16:40"
   }
  ],
  "research": {
