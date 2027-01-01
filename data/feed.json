@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T14:16:28-05:00",
+ "generated_at": "2027-01-01T14:18:01-05:00",
  "advisor": {
-  "state": "working",
-  "last_active": "2027-01-01T14:15:05",
-  "now": "Researching Game status check: London, Stevenson, Tuten, Evans"
+  "state": "idle",
+  "last_active": "2027-01-01T14:16:52",
+  "now": "Waiting for your next text"
  },
  "delegations": [
   {
@@ -219,9 +219,9 @@
   {
    "label": "Research: Game status check: London, Stevenson, Tuten, Evans",
    "kind": "research",
-   "status": "running",
+   "status": "done",
    "started": "2027-01-01T14:15:05",
-   "done": null
+   "done": "2027-01-01T14:16:52"
   }
  ],
  "research": {
@@ -356,8 +356,8 @@
     "slug": "game-status-check-london-stevenson-tuten-evans",
     "title": "Game status check: London, Stevenson, Tuten, Evans",
     "why": "Your Week 16 lineups include questionable players in EPIC (London, Stevenson), Meech Invitational (Tuten) and Carbon Arc (Evans), so you need backups ready before they lock.",
-    "status": "running",
-    "updated": "2027-01-01T14:15:05"
+    "status": "done",
+    "updated": "2027-01-01T14:16:52"
    },
    {
     "slug": "carbon-arc-week-17-start-sit-and-streamers",
@@ -365,9 +365,22 @@
     "why": "Your 89.2-75.34 week 16 playoff win could put your team in the title game, so check Parkinson's status, your RB/FLEX choices and the best available DEF and kicker.",
     "status": "planned",
     "updated": "2026-12-29T10:16:06"
+   },
+   {
+    "slug": "epic-week-17-def-bills-or-raiders",
+    "title": "EPIC week 17 DEF: Bills or Raiders?",
+    "why": "Your DEF slot is empty against maddere and you lead by only 22.9-22.5, so check whether your Bills, your Raiders or a free-agent defense is the best play.",
+    "status": "planned",
+    "updated": "2027-01-01T14:17:01"
    }
   ],
   "reports": [
+   {
+    "slug": "game-status-check-london-stevenson-tuten-evans",
+    "title": "Game status check: London, Stevenson, Tuten, Evans",
+    "date": "2027-01-01",
+    "summary": "I've got the statuses confirmed as far as they go, so I'm writing up the report now."
+   },
    {
     "slug": "richardson-vs-goff-week-16-epic-starter",
     "title": "Richardson vs. Goff: Week 16 EPIC starter",
